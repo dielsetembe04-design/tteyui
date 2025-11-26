@@ -1,0 +1,575 @@
+/* Estilo Geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    color: #fff;
+    height: 100vh;
+}
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.btn-contacto button {
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #0867d4c7;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+h2.titulo {
+    color: #fff;
+    font-size: 32px;
+    text-align: center;
+}
+
+h2.titulo span {
+    color: #0066ff;
+}
+
+/* Estilo Do Cabecalho*/
+header {
+    padding: 40px 4%;
+}
+
+header>.interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+}
+
+header a {
+    color: #ada5a5;
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+
+}
+
+header nav.menu-desktop a:hover {
+    color: #fff;
+    transform: scale(1.05);
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav.menu-desktop ul li {
+    display: inline-block;
+    padding: 0 40px;
+}
+
+
+.btn-contacto button:hover,
+from .btn-enviar input:hover {
+    box-shadow: 0px 0px 8px #cfd8dad2;
+    transform: scale(1.05);
+}
+
+/*Estilo MENU mobile*/
+.btn-abrir-menu i {
+    color: blue;
+    font-size: 40px;
+}
+
+.menu-mobile {
+    background-color: #000;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 99999;
+    width: 0%;
+    overflow: hidden;
+    transition: .5s;
+}
+
+.menu-mobile.abrir-menu {
+    width: 70%;
+}
+
+.menu-mobile.abrir-menu~.overlay-menu {
+    display: block;
+}
+
+.menu-mobile .btn-fechar {
+    padding: 20px 5%;
+}
+
+.menu-mobile .btn-fechar {
+    padding: 20px 5%;
+}
+
+.menu-mobile .btn-fechar i {
+    color: rgba(81, 84, 216, 0.863);
+    font-size: 40px;
+}
+
+.menu-mobile nav ul {
+    text-align: right;
+}
+
+.menu-mobile nav ul li a {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 20px 8%;
+    display: block;
+}
+
+.menu-mobile nav ul li a:hover {
+    background-color: rgba(50, 122, 230, 0.637);
+    color: #000;
+}
+
+.overlay-menu {
+    background-color: rgba(0, 0, 0, 0.432);
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 8888;
+    display: none;
+}
+
+/* ESTILO DO TOPO DO SITE*/
+section.topo-do-site {
+    padding: 40px 4%;
+}
+
+section.topo-do-site .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.topo-do-site h1 {
+    color: #fff;
+    font-size: 42px;
+    line-height: 40px;
+}
+
+.topo-do-site h1 span {
+    color: #0051ff;
+}
+
+.topo-do-site .txt-topo-site p {
+    color: #fff;
+    margin: 40px 0;
+}
+
+.topo-do-site .img-topo-site img {
+    border-radius: 50%;
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+@keyframes flutuar {
+    0% {
+        top: 0;
+    }
+
+    100% {
+        top: 30px;
+    }
+}
+
+/* ESTILO DAS ESPECIALSIDADE*/
+section.especialidades {
+    padding: 40px 4%;
+}
+
+.te section.especialidades .flex {
+    gap: 60px;
+}
+
+.especialidades .especialidades-box {
+    color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    border: 20px solid #fff;
+    margin-top: 45px;
+    transition: .2s;
+}
+
+.especialidades .especialidades-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.219);
+}
+
+.especialidades .especialidades-box i {
+    font-size: 70px;
+    color: #00ff08;
+}
+
+.especialidades .especialidades-box p {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+/* estilo do sobre*/
+section.sobre {
+    padding: 40px 4%;
+}
+
+section.sobre .flex {
+    align-items: center;
+    gap: 60px;
+}
+
+.sobre .txt-sobre {
+    color: #fff;
+
+}
+
+.sobre .txt-sobre h2 {
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 30px;
+}
+
+.sobre .txt-sobre h2 {
+    color: #00ff08;
+    display: block;
+}
+
+
+.sobre .txt-sobre h1 {
+    margin: 10px;
+    text-align: center;
+}
+
+.parag {
+    padding: 0 20px;
+    font-size: 30px;
+}
+
+section {
+    padding: 60px 5%;
+    color: white;
+    font-family: Poppins, sans-serif;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #00c8ff;
+}
+
+.linha {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    position: relative;
+    width: 660px;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    border: 2px solid rgba(0, 200, 255, 0.4);
+    box-shadow: 0 0 15px rgba(0, 200, 255, 0.7);
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+/* -------------------- Imagens e vídeos --------------------- */
+
+.card img,
+.card video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* Zoom SEM desfoque */
+
+.card:hover img,
+.card:hover video {
+    transform: scale(1.2);
+}
+
+
+
+
+
+
+
+.btn-social button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    border: none;
+    background-color: #1304db;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+}
+
+/*ESTILO DO PORTIFOLIO*/
+section.portifolio {
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px rgb(231, 219, 219);
+}
+
+.photo {
+    display: flex;
+    justify-content: space-between;
+    padding: 20% 10px;
+}
+
+s .img-port {
+    width: 360px;
+    height: 460px;
+    background-size: cover;
+    background-position: 100% 0%;
+    transition: 8s;
+    cursor: pointer;
+    border-radius: 40px;
+    position: relative;
+}
+
+.img-port:hover {
+    background-position: 100% 100%;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #fff;
+    opacity: 0;
+    transition: .5s;
+}
+
+.overlay:hover {
+    opacity: 1;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px 50px;
+}
+
+.item {
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 191, 255, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.item:hover {
+    transform: scale(1.03);
+}
+
+.item img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: filter 0.4s ease;
+}
+
+.item:hover img {
+    filter: blur(4px) brightness(80%);
+}
+
+@media (max-width: 600px) {
+    .galeria {
+        padding: 10px 20px;
+        gap: 15px;
+    }
+}
+
+/*ESTILO DO FORMALARIO DE CONTACTO*/
+section.formulario {
+    padding: 80px 4%;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    background-color: #ada3a33d;
+    border: 0;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #ffffffbd;
+    font-size: 18px;
+}
+
+form textarea {
+    resize: none;
+    max-height: 200px;
+}
+
+from .btn-enviar {
+    margin-top: 20px;
+    text-align: center;
+}
+
+from .btn-enviar input {
+    width: 120px;
+    background-color: #0cce16;
+    color: #75c40e8a;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 2s;
+}
+
+/*ESTILO DO RODAPE*/
+
+footer {
+    padding: 40px 4%;
+    box-shadow: 0 0 40px 10px rgba(231, 219, 219, 0.089);
+}
+
+footer,
+.flex {
+    justify-content: space-between;
+}
+
+footer .line-footer {
+    padding: 20px 0;
+}
+
+.borda {
+    border-top: 2px solid #00ff0894;
+}
+
+footer .line-footer p i {
+    color: #00ff08;
+    font-size: 22px;
+}
+
+footer .line-footer p a {
+    color: #4e4b4b;
+}
+
+@media screen and (max-width: 1020px) {
+
+    /*classes gerais*/
+    .flex {
+        flex-direction: column-reverse;
+    }
+
+    h2.titulo {
+        font-size: 30px;
+        line-height: 34px;
+    }
+
+    /*cabecalho*/
+    .menu-desktop,
+    .btn-contacto {
+        display: none;
+    }
+
+    /*topo do site*/
+    section.topo-do-site {
+        padding: 20px 8%;
+    }
+
+    .topo-do-site h1 {
+        font-size: 30px;
+    }
+
+    .topo-do-site .img-topo-site img {
+        width: 100%;
+    }
+
+    /* ESTILO DAS ESPECIALSIDADE*/
+    section.especialidades {
+        padding: 40px 8%;
+    }
+
+    /*sobre*/
+    section.sobre {
+        padding: 40px 8%;
+    }
+
+    .sobre .txt-sobre h2 {
+        font-size: 34px;
+        line-height: 35px;
+        text-align: center;
+    }
+
+    .btn-social {
+        text-align: center;
+        width: 10px;
+        height: 100px;
+    }
+
+    .img-sobre img {
+        width: 100%;
+    }
+
+    /*portifolio*/
+    section.portifolio {
+        padding: 80px 8%;
+
+    }
+
+    img-port {
+        width: 100px;
+    }
+
+    /*roda pe*/
+
+    footer,
+    .flex {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    footer .line-footer {
+        text-align: center;
+        display: flex;
+        width: 100px;
+        height: 150px;
+    }
+}
